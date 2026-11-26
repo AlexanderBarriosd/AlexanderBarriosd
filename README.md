@@ -40,21 +40,22 @@
 ### 🚀 Proyectos Destacados
 
 * **OrderHub (SaaS Cloud):** Plataforma multi-tenant para gestión de pedidos e inventarios en tiempo real desplegada sobre infraestructura AWS (S3, Lambda, API Gateway, DynamoDB y RDS PostgreSQL).
-* **HeavyParts / AB Industrial Logistics:** Plataforma web de comercio electrónico y cotización para maquinaria pesada y repuestos.
+* **Kerval Machinery:** Plataforma web de comercio electrónico y cotización para maquinaria pesada y repuestos.
 * **JungleAdventure:** Desarrollo de mecánicas y sistemas de juego en Roblox Studio sincronizado en tiempo real con VS Code.
 
 ---
 
-### 🎯 Sobre mí, Gustos y Hobbies
+### Sobre mí
 
-* 🏋️‍♂️ Entrenamiento de fuerza y gimnasio en casa.
-* 🎮 Videojuegos de estrategia, acción y desarrollo en Roblox Studio.
-* ⚽ Análisis estadístico deportivo y fútbol europeo.
-* ☁️ Aprendizaje continuo en despliegue automatizado (CI/CD) y arquitectura en la nube.
+Soy estudiante de **Ingeniería de Sistemas** en la **Corporación Universidad de la Costa (CUC)**, en Barranquilla, Colombia. Me interesa el diseño y desarrollo de aplicaciones web, bases de datos y arquitecturas en la nube orientadas a resolver problemas reales de gestión y operación.
+
+- **Enfoque académico y técnico:** Desarrollo de aplicaciones Full Stack, modelado de datos, automatización de despliegues (CI/CD) y servicios en AWS.
+- **Metodología de trabajo:** Control de versiones con Git/GitHub, trabajo en equipo mediante ramas y revisiones de código, y documentación técnica estructurada.
+- **Objetivos de formación:** Fortalecer buenas prácticas de ingeniería de software, seguridad en la nube y escalabilidad de soluciones SaaS.
 
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AlexanderBarriosd&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexanderBarriosd&layout=compact&theme=tokyonight&hide_border=true" height="150" />
 </div>
