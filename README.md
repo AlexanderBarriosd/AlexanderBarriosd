@@ -1,6 +1,6 @@
 <!-- BANNER SUPERIOR (Aquí irá tu imagen personalizada ./assets/banner.png) -->
 <div align="center">
-  <img src=""C:\Users\Alexander\Downloads\github-header-banner.png"" alt="Banner Alexander Barrios" width="100%" />
+  <img src="./banner.png" alt="Banner Alexander Barrios" width="100%" />
 </div>
 
 <h1 align="center">Hola, soy Alexander David Barrios Diaz 👋</h1>
@@ -16,8 +16,7 @@
 <table>
   <tr>
     <td align="center" width="260">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Logo_Universidad_de_la_Costa_CUC.svg/512px-Logo_Universidad_de_la_Costa_CUC.svg.png" alt="Universidad de la Costa CUC" width="210" />
-    </td>
+     <img src="./logo-cuc.png" alt="Universidad de la Costa CUC" width="210" />
     <td align="center" width="260">
       <img src="https://img.shields.io/badge/4TO_SEMESTRE-b01e3c?style=for-the-badge&logoColor=white" alt="4to Semestre" /><br/>
       <sub><b>Ingeniería de Sistemas</b></sub><br/>
