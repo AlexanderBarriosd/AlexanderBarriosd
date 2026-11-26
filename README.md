@@ -1,12 +1,11 @@
-<!-- BANNER SUPERIOR (Aquí irá tu imagen personalizada ./assets/banner.png) -->
 <div align="center">
   <img src="./banner.png" alt="Banner Alexander Barrios" width="100%" />
 </div>
 
-<h1 align="center">Hola, soy Alexander David Barrios Diaz 👋</h1>
+<h1 align="center">Hola, soy Alexander David Barrios Diaz </h1>
 
 <p align="center">
-  Estudiante de Ingeniería de Sistemas en Barranquilla, Colombia 🇨🇴 | Apasionado por el desarrollo Full Stack, arquitectura Cloud en AWS y automatización CI/CD.
+  Estudiante de Ingeniería de Sistemas en Barranquilla, Colombia 🇨🇴 | Apasionado por el desarrollo Full Stack, arquitectura Cloud en AWS y las redes informáticas.
 </p>
 
 ---
@@ -45,7 +44,7 @@
 
 ---
 
-### Sobre mí
+### 🙋 Sobre mí
 
 Soy estudiante de **Ingeniería de Sistemas** en la **Corporación Universidad de la Costa (CUC)**, en Barranquilla, Colombia. Me interesa el diseño y desarrollo de aplicaciones web, bases de datos y arquitecturas en la nube orientadas a resolver problemas reales de gestión y operación.
 
